@@ -1,0 +1,32 @@
+#cat{
+    width:30px;
+    aspect-ratio: 1/1;
+    position: absolute;
+    background-color: orange;
+    z-index: 10;
+    height: 30px;
+    left: 34.625%;
+}
+#catPlace{
+    position: relative;
+    height: 100%;
+}
+
+#table{
+    height: 100%;
+    position: absolute;
+    left: 33.5%;
+    background-color: rgb(223, 101, 101);
+    width: 33%;
+    margin: auto;
+    display: grid;
+    
+}
+header{
+    text-align:  center;
+    font-size: large;
+}
+
+body{margin: 0;}
+header,footer{padding: 20px;}
+
